@@ -2,8 +2,8 @@
 
 > Part of **AmanaPay**, an open-source payment app for Algeria: wallet, QR and NFC payments at
 > merchants, invoices, refunds and disputes, with a fraud check before money moves. Repositories:
-> **[backend](https://github.com/AmanaPayDev/amanapay-backend)** (API, ledger, fraud scoring) · **[web](https://github.com/AmanaPayDev/amanapay-web)** · **[mobile](https://github.com/AmanaPayDev/amanapay-mobile)** (Android, users) ·
-> **[pos](https://github.com/AmanaPayDev/amanapay-pos)** (Android, merchants) · **[model](https://github.com/AmanaPayDev/amanapay-model)** (fraud model). Licence: Apache-2.0 (`LICENSE`, `NOTICE`).
+> **[backend](https://github.com/AmanaPayDev/backend)** (API, ledger, fraud scoring) · **[web](https://github.com/AmanaPayDev/web)** · **[mobile](https://github.com/AmanaPayDev/mobile)** (Android, users) ·
+> **[pos](https://github.com/AmanaPayDev/pos)** (Android, merchants) · **[fraud-model](https://github.com/AmanaPayDev/fraud-model)** (fraud model). Licence: Apache-2.0 (`LICENSE`, `NOTICE`).
 > Not a licensed payment service: card payments and bank payouts are sandboxes, and the fraud model
 > is trained on synthetic data (see `NOTICE`).
 
@@ -125,12 +125,25 @@ backend loads the fraud model from `../../model`, or from `FRAUD_MODEL_DIR`).
 ```
 amanapay/
 ├── CLAUDE.md        the project rulebook (a copy is in every repository)
-├── model/           fraud model repository
+├── model/           fraud-model repository (cloned into a folder named model)
 └── repos/
     ├── backend/
     ├── web/
     ├── mobile/
     └── pos/
+```
+
+Clone commands (folder names matter):
+
+```
+mkdir amanapay && cd amanapay
+git clone https://github.com/AmanaPayDev/fraud-model model
+mkdir repos && cd repos
+git clone https://github.com/AmanaPayDev/backend
+git clone https://github.com/AmanaPayDev/web
+git clone https://github.com/AmanaPayDev/mobile
+git clone https://github.com/AmanaPayDev/pos
+cp backend/CLAUDE.md ..
 ```
 
 Project rules: `CLAUDE.md`. Contributing: `CONTRIBUTING.md`. Security reports: `SECURITY.md`.
