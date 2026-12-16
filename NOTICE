@@ -1,0 +1,13 @@
+AmanaPay
+Copyright 2026 Akram Louze and the AmanaPay contributors
+
+This product is licensed under the Apache License, Version 2.0 (see LICENSE).
+
+Trademarks: the name "AmanaPay" and the AmanaPay logo are not licensed under the Apache
+License (see its section 6). You may use them to refer to this project, but not to name or
+brand your own product or service, or to suggest that it is AmanaPay or endorsed by it.
+
+Not a licensed payment service: this code has not been reviewed or approved by the Bank of
+Algeria or any other authority. Card payments and bank payouts are sandbox simulations only,
+and the fraud model was trained on synthetic data. Operating it with real money requires the
+licences, security review and real integrations that a payment service provider needs.

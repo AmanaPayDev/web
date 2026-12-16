@@ -1,0 +1,103 @@
+/* Self-hosted IBM Plex (no CDN). Weights per VISUAL_IDENTITY §5. */
+@import '@fontsource/ibm-plex-sans/400.css';
+@import '@fontsource/ibm-plex-sans/500.css';
+@import '@fontsource/ibm-plex-sans/600.css';
+@import '@fontsource/ibm-plex-sans-arabic/400.css';
+@import '@fontsource/ibm-plex-sans-arabic/500.css';
+@import '@fontsource/ibm-plex-sans-arabic/600.css';
+@import '@fontsource/ibm-plex-mono/400.css';
+@import '@fontsource/ibm-plex-mono/500.css';
+/* Landing hero title only: true Black (900) weights, which IBM Plex does not have. */
+@import '@fontsource/noto-sans/900.css';
+@import '@fontsource/noto-kufi-arabic/900.css';
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --text-body: 16px;
+    --text-small: 14px;
+    --text-caption: 12px;
+    --text-lead: 18px;
+    --ease-soft: cubic-bezier(0.22, 1, 0.36, 1);
+  }
+
+  /* Arabic body text one step larger for legibility (VISUAL_IDENTITY §5). */
+  html[lang='ar'] {
+    --text-body: 17px;
+    --text-small: 15px;
+    --text-caption: 13px;
+    --text-lead: 19px;
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    html {
+      scroll-behavior: smooth;
+    }
+  }
+
+  body {
+    @apply bg-ivory font-sans text-body text-ink antialiased;
+  }
+
+  html[lang='ar'] body {
+    @apply font-arabic;
+  }
+
+  /* Visible focus: 2 px action green on light surfaces… */
+  :focus-visible {
+    outline: 2px solid theme('colors.action');
+    outline-offset: 2px;
+  }
+
+  /* …and gold on dark green, where action green would be invisible. */
+  .on-dark :focus-visible {
+    outline-color: theme('colors.gold.DEFAULT');
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      transition-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  /* Landing hero title: Noto Sans Black, and Noto Kufi Arabic Black (drawn for large Arabic
+     headlines) in Arabic. Arabic keeps zero letter spacing. */
+  .font-hero {
+    font-family: 'Noto Sans', 'IBM Plex Sans', system-ui, sans-serif;
+    font-weight: 900;
+  }
+
+  /* Heavy display type reads better slightly tight. Latin only: tracking breaks Arabic joins. */
+  html:not([lang='ar']) .font-hero {
+    letter-spacing: -0.02em;
+  }
+
+  html[lang='ar'] .font-hero {
+    font-family: 'Noto Kufi Arabic', 'Noto Sans', sans-serif;
+  }
+
+  /* Zellige-inspired 8-point star at ~5% opacity, only on dark green surfaces (VISUAL_IDENTITY §6). */
+  .zellige {
+    opacity: 0.05;
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='64' height='64' viewBox='0 0 64 64'%3E%3Cg fill='none' stroke='%23F2F5EC' stroke-width='1.5'%3E%3Crect x='20' y='20' width='24' height='24'/%3E%3Crect x='20' y='20' width='24' height='24' transform='rotate(45 32 32)'/%3E%3C/g%3E%3C/svg%3E");
+    background-size: 64px 64px;
+  }
+}
+
+/* Arabic needs taller headings: dots and vowel marks sit above and below the line. Outside the
+   layers so it wins over the text-size utilities' line height. */
+html[lang='ar'] :is(h1, h2, h3, h4) {
+  line-height: 1.4;
+}

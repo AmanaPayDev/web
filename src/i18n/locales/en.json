@@ -1,0 +1,421 @@
+{
+  "app": {
+    "name": "AmanaPay",
+    "tagline": "Pay with confidence",
+    "taglineBody": "Send and receive money in seconds, with fraud protection on every payment.",
+    "skipToContent": "Skip to main content",
+    "loading": "Loading…"
+  },
+  "landing": {
+    "nav": {
+      "signIn": "Sign in"
+    },
+    "hero": {
+      "body": "Send money to the people you care about in seconds. Before every transfer you see the name of the person receiving it, and every payment is checked before any money moves.",
+      "cta": "Create my account",
+      "title": "Your dinars reach the right person"
+    },
+    "preview": {
+      "name": "Karim M."
+    },
+    "steps": {
+      "title": "Three steps to your first transfer",
+      "phone": {
+        "title": "Enter your mobile number",
+        "body": "We text you a code to confirm the number is yours.",
+        "field": "Your mobile number"
+      },
+      "secure": {
+        "title": "Secure your account",
+        "body": "Choose your payment PIN and fill in the details from your ID document.",
+        "id": "ID document"
+      },
+      "send": {
+        "title": "Send with confidence",
+        "body": "Enter your contact's number, check their name, then confirm with your PIN."
+      }
+    },
+    "protection": {
+      "title": "Amana means “trust”",
+      "body": "Three safeguards come with every payment, so your money reaches the right person.",
+      "verified": {
+        "title": "Verified recipient",
+        "body": "Before you send, you see the recipient's name and whether they have verified their identity."
+      },
+      "pin": {
+        "title": "Your PIN for every payment",
+        "body": "No payment leaves without your payment PIN, which only you know."
+      },
+      "review": {
+        "title": "Every transfer checked",
+        "body": "Each payment is reviewed before any money moves. If something looks unusual, we ask you to confirm or check it before it goes through."
+      }
+    },
+    "features": {
+      "title": "Your everyday payments, in one place",
+      "soon": "Coming soon",
+      "send": {
+        "title": "Send money",
+        "body": "To your contacts' mobile numbers, in seconds."
+      },
+      "pay": {
+        "title": "Pay in store",
+        "body": "At shops that use AmanaPay, with a QR code or a contactless tap (NFC)."
+      },
+      "invoices": {
+        "title": "Create invoices",
+        "body": "Individual or merchant, send an invoice as a link or QR code and get paid."
+      },
+      "deposit": {
+        "title": "Top up your account",
+        "body": "With your CIB or Edahabia card, on the secure payment page. AmanaPay never sees your card details."
+      },
+      "withdraw": {
+        "title": "Transfer to your bank",
+        "body": "To your bank account, identified by its RIB. The bank's name appears as you type."
+      },
+      "disputes": {
+        "title": "Report a problem",
+        "body": "Does a payment look suspicious? Open a dispute and our team will look into it."
+      },
+      "available": "Available today"
+    },
+    "closing": {
+      "title": "Your account in a few minutes",
+      "body": "All you need is an Algerian mobile number",
+      "cta": "Create my account"
+    },
+    "footer": {
+      "about": "Simple, protected payments in Algeria",
+      "rights": "© {{year}} AmanaPay. All rights reserved."
+    },
+    "widget": {
+      "title": "Try a transfer",
+      "label": "You send",
+      "invalid": "Enter a valid amount",
+      "to": "to"
+    },
+    "phone": {
+      "note": "December rent"
+    },
+    "journey": {
+      "title": "Payment to",
+      "amount": "Amount entered",
+      "pin": "Payment PIN confirmed",
+      "checked": "Payment checked by AmanaPay"
+    },
+    "faq": {
+      "title": "Frequently asked questions",
+      "needs": {
+        "q": "What do I need to open an account?",
+        "a": "An Algerian mobile number and your ID document. You get a code by text message, choose your payment PIN, then fill in the details from your ID."
+      },
+      "who": {
+        "q": "Who can I send money to?",
+        "a": "Anyone with an AmanaPay account, using their mobile number. Before you send, you see their name and whether they have verified their identity."
+      },
+      "pin": {
+        "q": "Why a PIN for every payment?",
+        "a": "So no payment leaves without you. Your payment PIN has 6 digits and only you know it."
+      },
+      "checks": {
+        "q": "What happens if a payment looks unusual?",
+        "a": "We ask you to confirm it is you with a code sent by text message, or we check the payment before it goes through. We let you know as soon as the check is done."
+      },
+      "languages": {
+        "q": "Which languages is AmanaPay available in?",
+        "a": "Arabic, French and English."
+      }
+    }
+  },
+  "nav": {
+    "main": "Main navigation",
+    "home": "Home",
+    "send": "Send",
+    "history": "History",
+    "settings": "Settings",
+    "back": "Back"
+  },
+  "languages": {
+    "label": "Language",
+    "fr": "Français",
+    "ar": "العربية",
+    "en": "English"
+  },
+  "common": {
+    "continue": "Continue",
+    "cancel": "Cancel",
+    "retry": "Try again",
+    "backHome": "Back to home",
+    "change": "Edit",
+    "optional": "optional",
+    "loadError": "We can't load this information right now.",
+    "stepOf": "Step {{current}} of {{total}}"
+  },
+  "auth": {
+    "phone": {
+      "title": "Sign in",
+      "subtitle": "Enter your mobile number. We'll send you a code by SMS.",
+      "label": "Mobile number",
+      "hint": "For example 0551 23 45 67",
+      "submit": "Get the code",
+      "invalid": "Enter a valid Algerian mobile number starting with 05, 06 or 07."
+    },
+    "otp": {
+      "title": "Enter the code",
+      "subtitle": "We sent a 6-digit code to {{phone}}.",
+      "label": "Verification code",
+      "submit": "Confirm",
+      "invalid": "The code has 6 digits.",
+      "resend": "Send the code again",
+      "resendIn": "Send again in {{time}}",
+      "resent": "We sent you a new code.",
+      "changeNumber": "Use another number"
+    },
+    "pin": {
+      "title": "Create your payment PIN",
+      "subtitle": "This 6-digit PIN confirms each of your payments. Never share it with anyone, not even AmanaPay.",
+      "label": "Payment PIN",
+      "confirmLabel": "Confirm the PIN",
+      "hint": "Avoid sequences (123456) and repeated digits (000000).",
+      "submit": "Save my PIN",
+      "invalid": "The PIN has exactly 6 digits.",
+      "mismatch": "The two PINs don't match.",
+      "weak": "This PIN is too easy to guess. Please choose another one."
+    },
+    "kyc": {
+      "title": "Your identity details",
+      "subtitle": "Regulations require us to identify you before your first payment. Your data is protected.",
+      "sections": {
+        "identity": "Identity",
+        "address": "Address",
+        "document": "Identity document"
+      },
+      "fields": {
+        "first_name": "First name",
+        "last_name": "Last name",
+        "birth_date": "Date of birth",
+        "birth_place": "Place of birth",
+        "nationality": "Nationality (country code)",
+        "address": "Address",
+        "home_wilaya": "Wilaya of residence",
+        "nin": "National identification number (NIN)",
+        "id_document_number": "ID document number",
+        "id_issue_date": "Issue date",
+        "id_expiry_date": "Expiry date",
+        "id_issue_place": "Place of issue"
+      },
+      "hints": {
+        "nin": "18 digits, shown on your biometric ID card.",
+        "nationality": "2 letters, for example DZ for Algeria."
+      },
+      "wilayaPlaceholder": "Choose a wilaya",
+      "wilayasLoading": "Loading wilayas…",
+      "submit": "Submit my details",
+      "errors": {
+        "required": "This field is required.",
+        "nin": "The NIN has exactly 18 digits.",
+        "nationality": "Enter a 2-letter country code, for example DZ.",
+        "birthDateFuture": "The date of birth must be in the past.",
+        "issueDateFuture": "The issue date must be in the past.",
+        "expiryBeforeIssue": "The expiry date must be after the issue date.",
+        "expired": "This ID document has expired. Please use a valid one.",
+        "summary": "Some fields need to be completed or corrected.",
+        "check": "Please check this field."
+      }
+    }
+  },
+  "home": {
+    "greeting": "Hello {{name}}",
+    "greetingNoName": "Hello",
+    "balanceLabel": "Available balance",
+    "send": "Send",
+    "limits": {
+      "title": "Your limits",
+      "dailyOutflow": "Sent today",
+      "balanceCeiling": "Balance against the account ceiling",
+      "usedOf": "{{used}} of {{limit}}"
+    },
+    "recent": {
+      "title": "Recent activity",
+      "seeAll": "See all",
+      "empty": "No transactions yet.",
+      "emptyHint": "Money you send and receive will appear here."
+    }
+  },
+  "transactions": {
+    "sentTo": "Sent to {{name}}",
+    "receivedFrom": "Received from {{name}}",
+    "unknownCounterparty": "an AmanaPay user",
+    "direction": {
+      "OUT": "Sent",
+      "IN": "Received"
+    },
+    "status": {
+      "COMPLETED": "Completed",
+      "ON_HOLD": "Under review",
+      "CHALLENGE_REQUIRED": "Confirmation needed",
+      "FAILED": "Not completed",
+      "PENDING": "In progress",
+      "AUTHORIZED": "In progress",
+      "REVERSED": "Reversed",
+      "DISPUTED": "Disputed",
+      "unknown": "Processing"
+    }
+  },
+  "history": {
+    "title": "History",
+    "subtitle": "All the money you've sent and received.",
+    "loadMore": "Show more",
+    "end": "You're all caught up.",
+    "empty": "No transactions yet.",
+    "emptyHint": "Money you send and receive will appear here."
+  },
+  "send": {
+    "title": "Send money",
+    "steps": {
+      "recipient": "Recipient",
+      "amount": "Amount",
+      "review": "Review",
+      "pin": "Confirmation"
+    },
+    "recipient": {
+      "title": "Who are you sending money to?",
+      "label": "Recipient's mobile number",
+      "hint": "For example 0661 23 45 67",
+      "submit": "Find",
+      "verified": "Verified recipient",
+      "unverified": "This recipient hasn't verified their identity yet. Only send money to someone you know.",
+      "change": "Choose another recipient"
+    },
+    "amount": {
+      "title": "How much do you want to send?",
+      "label": "Amount in dinars",
+      "available": "Available balance: {{balance}}",
+      "remaining": "You can still send {{remaining}} today.",
+      "overDaily": "This is more than you can still send today ({{remaining}}). Choose a smaller amount or try again tomorrow.",
+      "overBalance": "This is more than your available balance ({{balance}}).",
+      "noteLabel": "Message for the recipient",
+      "noteHint": "Up to 140 characters.",
+      "errors": {
+        "empty": "Enter an amount.",
+        "invalid": "Enter a valid amount, for example 1250 or 1250.50.",
+        "too_many_decimals": "Use at most two digits after the decimal point.",
+        "too_large": "This amount is too large.",
+        "zero": "The amount must be more than zero.",
+        "noteTooLong": "The message is too long (140 characters maximum)."
+      }
+    },
+    "review": {
+      "title": "Check before you send",
+      "to": "Recipient",
+      "amount": "Amount",
+      "note": "Message",
+      "notice": "Once you confirm, the money is sent straight away.",
+      "confirm": "Confirm payment"
+    },
+    "pin": {
+      "title": "Enter your payment PIN",
+      "subtitle": "To confirm sending {{amount}} to {{name}}.",
+      "label": "Payment PIN",
+      "submit": "Pay",
+      "invalid": "The PIN has 6 digits."
+    },
+    "processing": "Sending payment…",
+    "interrupted": {
+      "title": "The connection was interrupted",
+      "body": "We don't know yet whether the payment went through. You can safely try again: it won't be sent twice."
+    },
+    "result": {
+      "completed": {
+        "title": "Payment sent",
+        "body": "{{amount}} was sent to {{name}}."
+      },
+      "onHold": {
+        "title": "Payment under review",
+        "body": "For your security, this payment is being reviewed. We'll let you know as soon as it's done. You don't need to do anything."
+      },
+      "challenge": {
+        "title": "Confirm it's you",
+        "body": "To complete this payment, we need to check that it's really you. We'll send a code by SMS to your account's number.",
+        "send": "Get the code",
+        "sent": "Code sent to your account's number.",
+        "label": "Code received by SMS",
+        "submit": "Confirm payment",
+        "resend": "Send the code again"
+      },
+      "failed": {
+        "title": "The payment didn't go through"
+      },
+      "requestError": {
+        "title": "The payment wasn't sent"
+      },
+      "newPayment": "New payment",
+      "changeAmount": "Change the amount",
+      "viewHistory": "View history"
+    }
+  },
+  "payment": {
+    "failure": {
+      "insufficient_funds": "Your balance isn't enough for this payment. No money was taken from your account.",
+      "declined": "This payment couldn't be completed and no money was taken from your account. If you need help, our support team is here for you.",
+      "recipient_limit_reached": "The recipient can't receive this amount right now. No money was taken from your account. Try a smaller amount or try again later.",
+      "generic": "This payment couldn't be completed and no money was taken from your account. Please try again in a moment."
+    }
+  },
+  "badge": {
+    "verified": "Verified"
+  },
+  "settings": {
+    "title": "Settings",
+    "account": "My account",
+    "name": "Name",
+    "phone": "Mobile number",
+    "language": {
+      "title": "Language",
+      "description": "Choose the app language. Your choice is saved on this device."
+    },
+    "logout": {
+      "title": "Log out",
+      "description": "You'll need a new SMS code to sign in again.",
+      "button": "Log out"
+    }
+  },
+  "admin": {
+    "title": "Staff area",
+    "unavailable": "This area is not available yet."
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "This page doesn't exist or has moved."
+  },
+  "errors": {
+    "generic": "Something went wrong. Please try again in a moment.",
+    "attempts_left": "Attempts left: {{attempts}}.",
+    "network_error": "We can't connect. Check your internet connection and try again.",
+    "unauthenticated": "Your session has ended. Please sign in again.",
+    "session_expired": "Your session has ended. Please sign in again.",
+    "rate_limited": "Too many attempts. Please wait a few minutes before trying again.",
+    "validation_error": "Some details are missing or incorrect.",
+    "phone_invalid": "This mobile number isn't valid.",
+    "otp_invalid": "This code isn't right.",
+    "otp_expired": "This code has expired. Ask for a new one.",
+    "otp_too_many_attempts": "Too many wrong codes. Ask for a new one.",
+    "pin_already_set": "Your payment PIN is already set.",
+    "pin_too_weak": "This PIN is too easy to guess. Please choose another one.",
+    "pin_invalid": "Incorrect payment PIN.",
+    "pin_locked": "For your security, your payment PIN is locked for 30 minutes after several incorrect attempts.",
+    "pin_not_set": "Please create your payment PIN first.",
+    "kyc_already_done": "Your identity details are already saved.",
+    "kyc_required": "Complete your identity details to send money.",
+    "nin_already_registered": "This NIN is already linked to an AmanaPay account: only one account is allowed per person. Contact our support team if you think this is a mistake.",
+    "recipient_not_found": "There's no AmanaPay account for this number. Please check the number.",
+    "recipient_cannot_receive": "This recipient can't receive money yet: they first need to finish signing up.",
+    "payment_auth_required": "Confirm the payment with your PIN.",
+    "payment_auth_invalid": "The confirmation has expired. Please enter your payment PIN again.",
+    "daily_limit_reached": "You've reached your sending limit for today. Choose a smaller amount or try again tomorrow.",
+    "amount_invalid": "This amount isn't valid.",
+    "same_account": "You can't send money to yourself.",
+    "idempotency_key_reused": "This payment has already been processed. Check your history before trying again."
+  }
+}
