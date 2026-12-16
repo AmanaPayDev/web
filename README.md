@@ -2,8 +2,8 @@
 
 > Part of **AmanaPay**, an open-source payment app for Algeria: wallet, QR and NFC payments at
 > merchants, invoices, refunds and disputes, with a fraud check before money moves. Repositories:
-> **backend** (API, ledger, fraud scoring) · **web** · **mobile** (Android, users) · **pos**
-> (Android, merchants) · **model** (fraud model). Licence: Apache-2.0 (`LICENSE`, `NOTICE`).
+> **[backend](https://github.com/AmanaPayDev/amanapay-backend)** (API, ledger, fraud scoring) · **[web](https://github.com/AmanaPayDev/amanapay-web)** · **[mobile](https://github.com/AmanaPayDev/amanapay-mobile)** (Android, users) ·
+> **[pos](https://github.com/AmanaPayDev/amanapay-pos)** (Android, merchants) · **[model](https://github.com/AmanaPayDev/amanapay-model)** (fraud model). Licence: Apache-2.0 (`LICENSE`, `NOTICE`).
 > Not a licensed payment service: card payments and bank payouts are sandboxes, and the fraud model
 > is trained on synthetic data (see `NOTICE`).
 
